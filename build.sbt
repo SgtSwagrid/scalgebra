@@ -11,7 +11,7 @@ ThisBuild / scalacOptions ++= Seq(
 )
 
 // MUnit is used as the test framework for all subprojects.
-ThisBuild / libraryDependencies += "org.scalameta" %% "munit" % "1.3.6" % Test
+ThisBuild / libraryDependencies += "org.scalameta" %% "munit" % "1.3.7" % Test
 
 lazy val `scalgebra-root` = project
   .in(file("."))
@@ -80,5 +80,5 @@ lazy val `scalgebra-connector-zio-prelude` = project
   .dependsOn(`scalgebra`)
   .settings(
     packagePrefix := "com.alecdorrington.scalgebra.connector.zioprelude",
-    libraryDependencies += "dev.zio" %% "zio-prelude" % "1.0.0-RC48",
+    libraryDependencies += "dev.zio" %% "zio-prelude" % "1.0.0-RC49",
   )
