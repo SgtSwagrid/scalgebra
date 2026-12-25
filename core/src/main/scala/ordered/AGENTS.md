@@ -1,4 +1,4 @@
-# CLAUDE.md
+# AGENTS.md
 
 This file provides guidance to [Claude Code](https://claude.com/product/claude-code) when working with code in this directory.
 It is not intended for human eyes.
@@ -17,7 +17,7 @@ It is not intended for human eyes.
 
 ### Companion object structure
 
-Same rules as the parent package (see [../CLAUDE.md](../CLAUDE.md)): no `Ops`
+Same rules as the parent package (see [../AGENTS.md](../AGENTS.md)): no `Ops`
 traits, no summoners, no `Canonical` machinery. Companion objects that would
 be empty are omitted entirely.
 

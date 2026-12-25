@@ -1,4 +1,4 @@
-# CLAUDE.md
+# AGENTS.md
 
 This file provides guidance to [Claude Code](https://claude.com/product/claude-code) when working with code in this directory.
 It is not intended for human eyes.
@@ -13,7 +13,7 @@ It is not intended for human eyes.
   of [ordered](../ordered) — one `ArchimedeanFoo` per `OrderedFoo`, where
   `ArchimedeanFoo` extends the Archimedean versions of `OrderedFoo`'s ordered
   parents, plus `OrderedFoo` itself. The same rules apply as in
-  [../CLAUDE.md](../CLAUDE.md) and [../ordered/CLAUDE.md](../ordered/CLAUDE.md).
+  [../AGENTS.md](../AGENTS.md) and [../ordered/AGENTS.md](../ordered/AGENTS.md).
 - One deliberate asymmetry: `ArchimedeanDifferenceSemigroup` extends
   `ArchimedeanDifference` and `ArchimedeanQuotientSemigroup` extends
   `ArchimedeanQuotient`, even though the ordered equivalents skip
