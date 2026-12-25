@@ -1,4 +1,4 @@
-# CLAUDE.md
+# AGENTS.md
 
 This file provides guidance to [Claude Code](https://claude.com/product/claude-code) when working with code in this directory.
 It is not intended for human eyes.
@@ -9,7 +9,7 @@ It is not intended for human eyes.
   standalone "spine" alongside the additive and multiplicative families in
   [arithmetic](../arithmetic), NOT a prefixed mirror of the base hierarchy like
   [ordered](../ordered)/[normed](../normed)/[archimedean](../archimedean).
-  The same rules apply as in [../CLAUDE.md](../CLAUDE.md).
+  The same rules apply as in [../AGENTS.md](../AGENTS.md).
 - Nomenclature: traits use mathematical names (`JoinSemilattice`,
   `BooleanAlgebra`); ops use logical names (`or`, `and`, `not`, `imp`) with
   symbolic aliases (`|`, `&`, `unary_!`; `imp` has no symbol — beware that
