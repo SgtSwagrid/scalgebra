@@ -1,6 +1,26 @@
 import IdeSettings.packagePrefix
-import sbtunidoc.BaseUnidocPlugin.autoImport.*
 import sbtunidoc.ScalaUnidocPlugin
+
+ThisBuild / description :=
+  "Fine-grained algebraic type classes for Scala 3 library authors."
+
+ThisBuild / homepage := Some(url("https://alecdorrington.com/scalgebra"))
+
+ThisBuild / organization         := "com.alecdorrington"
+ThisBuild / organizationName     := "Alec Dorrington"
+ThisBuild / organizationHomepage := Some(url("https://alecdorrington.com"))
+
+ThisBuild / versionScheme := Some("strict")
+
+ThisBuild / licenses :=
+  List("MIT" -> url("https://opensource.org/licenses/MIT"))
+
+ThisBuild / developers := List(Developer(
+  id = "SgtSwagrid",
+  name = "Alec Dorrington",
+  email = "alecdorrington@gmail.com",
+  url = url("https://github.com/SgtSwagrid"),
+))
 
 ThisBuild / scalaVersion := "3.9.0"
 
@@ -26,7 +46,12 @@ lazy val `scalgebra-root` = project
     `scalgebra-connector-zio-prelude`,
   )
   .settings(
-    ScalaUnidoc / unidoc / scalacOptions ++= Seq("-project", "Scalgebra"),
+    // sbt already names the project to Scaladoc, after its artifact, so that
+    // name is replaced: an option given twice is warned of.
+    ScalaUnidoc / unidoc / scalacOptions ~= { options =>
+      val (before, after) = options.span(_ != "-project")
+      before ++ Seq("-project", "Scalgebra") ++ after.drop(2)
+    },
   )
 
 lazy val `scalgebra` = project
